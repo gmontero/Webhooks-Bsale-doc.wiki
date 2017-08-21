@@ -18,7 +18,8 @@ Con los datos enviados en el estructura JSON podrás llamar a nuestra API.
   - Topic => Información respecto del tipo de recurso modificado (Documentos, Productos, variantes, stock y precios)
   - acction => Acción  ejecutada sobre el recurso. para ello se utiliza RESTful como estándar (POST, PUT o DELETE)
   - send => fecha en  formato de entero (Unix Time)
-* Se solicita que la notificación POS sea sobre SSL
+* Algunas notificaciones contendrán  estructuras JSON con campos extras com por ejemplo "officeId", en el caso de creación de documentos.
+* Se solicita que la notificación POS sea sobre SSL.
 * Se usan sustantivos, no verbos.
 * Se utilizan dos urls base por recurso "/clients.json", "clients/1.json"
 * Siempre se usa el nombre del recurso en plural.
