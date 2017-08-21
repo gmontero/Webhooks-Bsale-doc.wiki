@@ -6,6 +6,7 @@ cada vez que en Bsale se  genere un documento recibirás una notificación POST 
 "resource":"/v2/stocks/documents/14417", 
 "resourceId":"14417", 
 "topic":"document", 
-"action":"post", "officeId"=>"2"
+"action":"post", 
+"officeId":"2"
 }
 ```
