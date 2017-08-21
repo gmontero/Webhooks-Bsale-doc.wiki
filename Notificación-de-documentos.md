@@ -1,6 +1,6 @@
 ## Estructura JSON
 
-cada vez que en Bsale se  genere un documento recibirás una notificación POST a la URL que definiste con la siguiente estructura:
+Cada vez que en Bsale se  genere un documento recibirás una notificación POST a la URL que definiste con la siguiente estructura:
 ```Json
 {
 "resource":"/v2/stocks/documents/14417", 
@@ -10,3 +10,5 @@ cada vez que en Bsale se  genere un documento recibirás una notificación POST 
 "officeId":"2"
 }
 ```
+
+###resource : 
