@@ -21,4 +21,4 @@ Cada vez que en Bsale se  genere un documento recibirás una notificación POST 
 
 Es muy importante destacar que podrán obtener el objeto "document", pero con los datos de stock disponible de cada  variante incluida. Esto es de mucha utilidad cuando uno quiere mantener actualizado el inventario en un sistema externo. En este caso tendremos que:
 
-**resource**, "/v2/stocks/documents/14417.json" y si  requieres sólo el stock de una sucursal en particular "/v2/stocks/documents/14417.json?office=2"
+- **resource**, "/v2/stocks/documents/14417.json" y si  requieres sólo el stock de una sucursal en particular "/v2/stocks/documents/14417.json?office=2"
