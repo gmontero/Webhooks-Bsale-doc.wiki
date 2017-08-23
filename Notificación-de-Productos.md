@@ -1,24 +1,34 @@
 ## Estructura JSON
 
-Cada vez que en Bsale se  genere un documento recibirás una notificación POST a la URL que definiste con la siguiente estructura:
+Cada vez que en Bsale  se ejecuta una acción sobre la información asociada a un producto,  recibirás una notificación.
+En el caso en el que se cree un producto recibirás el siguiente Json
 ```Json
 {
-"cpnId": 2,
-"resource":"/documents/14417.json", 
-"resourceId":"14417", 
-"topic":"document", 
+"cpnId":2, 
+"resource":"/v2/products/952.json", 
+"resourceId":"952", 
+"topic":"product", 
 "action":"post", 
-"officeId":"2"
+"send":1503500856
 }
 ```
 
+En el caso que en bsale se haga una actualización de la información de un producto, recibirás:
+```Json
+{
+"cpnId":2, 
+"resource":"/v2/products/952.json", 
+"resourceId":"952", 
+"topic":"product", 
+"action":"put", 
+"send":1503500856
+}
+```
+
+**Es importante que tengas presente que no existirán notificaciones asociadas a borrado de productos ya que en Bsale no es posible borrarlos sólo se desactiva, proceso que es informado mediante una notificación "PUT"**
+
 - **cpnId**, Identificador de la instancia en la cual se generó la acción (Empresa) 
 - **resource**, Indicará donde puedes obtener el recurso  que se modificó
-- **resourceId**, Identificador único del recurso modificado
-- **topic**, Información respecto del tipo de recurso modificado, en este caso un documento.
-- **action**, Identifica el tipo de acción en este caso es un POST por lo que se está informando la creación de un documento.
-- **officeID**, En esta modificación se agrega el campo officeId, de manera de informar en la llamada de que sucursal se trata, esto para facilitar la identificación si corresponde o no ejecutar alguna tarea.
-
-Es muy importante destacar que podrán obtener el objeto "document", pero con los datos de stock disponible de cada  variante incluida. Esto es de mucha utilidad cuando uno quiere mantener actualizado el inventario en un sistema externo. En este caso tendremos que:
-
-- **resource**, "/v2/stocks/documents/14417.json" y si  requieres sólo el stock de una sucursal en particular "/v2/stocks/documents/14417.json?office=2"
+- **resourceId**, Identificador único de producto
+- **topic**, Información respecto del tipo de recurso modificado, en este caso un producto.
+- **action**, Identifica el tipo de acción en este caso son posible sólo acciones POST y PUT 
