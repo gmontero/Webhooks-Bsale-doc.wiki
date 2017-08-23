@@ -12,12 +12,12 @@ Con los datos enviados en el estructura JSON podrás llamar a nuestra API.
 ## Convenciones utilizadas
 
 * Cada estructura JSON contendrá al menos:
-  - cpnID  => Identificador único de la instancia en la cual se generó la acción (La empresa cliente)
-  - resource => Endpoint donde podrás obtener el recurso modificado.
-  - resourceID => Identificador único del recurso modificado.
-  - Topic => Información respecto del tipo de recurso modificado (Documentos, Productos, variantes, stock y precios)
-  - acction => Acción  ejecutada sobre el recurso. para ello se utiliza RESTful como estándar (POST, PUT o DELETE)
-  - send => fecha en  formato de entero (Unix Time)
+ - **cpnID**  => Identificador único de la instancia en la cual se generó la acción (La empresa cliente)
+  - **resource** => Endpoint donde podrás obtener el recurso modificado.
+  - **resourceID** => Identificador único del recurso modificado.
+  - **Topic** => Información respecto del tipo de recurso modificado (Documentos, Productos, variantes, stock y precios)
+  - **acction** => Acción  ejecutada sobre el recurso. para ello se utiliza RESTful como estándar (POST, PUT o DELETE)
+  - **send** => fecha en  formato de entero (Unix Time)
 * Algunas notificaciones contendrán  estructuras JSON con campos extras com por ejemplo "officeId", en el caso de creación de documentos.
 * Se solicita que la notificación POS sea sobre SSL.
 * Se usan sustantivos, no verbos.
