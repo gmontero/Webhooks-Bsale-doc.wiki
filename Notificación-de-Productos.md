@@ -25,7 +25,7 @@ En el caso que en bsale se haga una actualización de la información de un prod
 }
 ```
 
-**Es importante que tengas presente que no existirán notificaciones asociadas a borrado de productos ya que en Bsale no es posible borrarlos sólo se desactiva, proceso que es informado mediante una notificación "PUT"**
+**Es importante que tengas presente que no existirán notificaciones asociadas a acciones del tipo DELETE ya que en Bsale no es posible borrar un producto,  sólo se desactiva, proceso que es informado mediante una notificación "PUT"**
 
 - **cpnId**, Identificador de la instancia en la cual se generó la acción (Empresa) 
 - **resource**, Indicará donde puedes obtener el recurso  que se modificó
