@@ -19,6 +19,6 @@ Es muy importante destacar que en este caso sólo existen notificaciones de actu
 - **cpnId**, Identificador de la instancia en la cual se generó la acción (Empresa) 
 - **resource**, Indicará donde puedes obtener el recurso  que se modificó.
 - **resourceId**, Identificador único de una variante  a la cual se le modificó el stock
-- **topic**, Información respecto del tipo de recurso modificado, en este caso una stock.
-- **action**, Identifica el tipo de acción en este caso son posible sólo acciones POST y PUT 
+- **topic**, Información respecto del tipo de recurso modificado, en este caso el stock.
+- **action**, Identifica el tipo de acción en este caso son posible sólo acciones PUT 
 - **officeId**, identificador de la sucursal en la cual se generó la modificación del stock
