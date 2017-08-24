@@ -2,4 +2,5 @@
 * [[Notificación de documentos]]
 * [[Notificación de Productos]]
 * [[Notificación de Variantes]]
+* [[Notificación de precios]]
 * [[Notificación de cambios de stock]]
