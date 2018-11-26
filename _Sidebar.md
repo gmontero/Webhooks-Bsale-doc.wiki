@@ -1,4 +1,5 @@
 * [[Home]]
+* [[obtención datos de la instancia]]
 * [[Notificación de documentos]]
 * [[Notificación de Productos]]
 * [[Notificación de Variantes]]
