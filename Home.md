@@ -8,6 +8,7 @@ Estas notificaciones o "callback", son informadas mediante webhooks o también c
 De esta manera por ejemplo cada vez que en Bsale se cree un nuevo documento,  te avisaremos mediante una llamada POST a la URL que definiste, con una estructura JSON que contiene la información que te permitirá obtener el documento creado.
 
 Con los datos enviados en el estructura JSON podrás llamar a nuestra API.
+ 
 
 ## Convenciones utilizadas
 
