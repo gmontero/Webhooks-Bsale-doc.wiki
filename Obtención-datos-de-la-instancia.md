@@ -25,7 +25,7 @@ GET /v1/instances/basic/:access_token.json
 ```json
 {
   "id": 129577,
-  "code":"11111111-1"
+  "code":"11111111-1",
   "name": "Test Sale",
   "state": 0,
   "country": "CL",
