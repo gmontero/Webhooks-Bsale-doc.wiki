@@ -1,7 +1,7 @@
 ## Obtención del identificador de la instancia o cpnId
 
 Podrán notar en la documentación que cada notificación que se hace incorpora el identificador único de la instancia (cpnId). Este indentificador determina la empresa en la cual se generó la acción que se está informando.
-Ahora para poder obtener los datos de la empresa y mapearlos con los asociados a sus aplicaciones pueden utilizar el ednpoin de credenciales de la API de bsale, los cuales están disponibles en 
+Ahora para poder obtener los datos de la empresa y mapearlos con los asociados a sus aplicaciones pueden utilizar el endpoint de credenciales de la API de bsale, los cuales están disponibles en 
 
 https://credential.bsale.io
 
