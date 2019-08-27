@@ -5,7 +5,7 @@ Ahora para poder obtener los datos de la empresa y mapearlos con los asociados a
 
 https://credential.bsale.io
 
-El "End Poin" disponible para obtener los datos básicos es
+El "Endpoint" disponible para obtener los datos básicos es
 
 ```
 GET /v1/instances/basic/:access_token.json
